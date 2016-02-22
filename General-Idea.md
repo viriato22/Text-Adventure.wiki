@@ -5,7 +5,7 @@ doing here. Your purpose is to find out what happened to you and explore a world
 don’t remember.
 
 Map
-![Map](blob:https://drive.google.com/d5d1bdbb-a8ba-4a85-b834-e4b8ef4ab83e)
+![Map](http://i67.tinypic.com/a42ys.png)
 
 Items
 
